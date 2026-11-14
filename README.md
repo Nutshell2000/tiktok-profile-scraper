@@ -1,6 +1,6 @@
 # TikTok Profile Scraper: followers, likes and bio in bulk
 
-Get follower count, following, total likes, video count, bio, bio link and verified status for a list of TikTok usernames or profile links. No login needed.
+Get exact follower count, following, total likes, video count, average likes per video, bio link, verified, business account and TikTok Shop seller flags for a list of TikTok usernames or profile links. No login needed.
 
 This repo is a working example of calling the [TikTok Profile Scraper](https://apify.com/spellzcode/tiktok-profile-data) Apify actor from Node.js, Python, or without code. The actor runs on Apify's cloud; you pay per result and Apify's free plan includes $5 of monthly credit.
 
@@ -105,11 +105,11 @@ All fields are described on the actor's **Input** tab.
 
 ## Price
 
-$3 per 1,000 profiles returned; missing or private accounts are free. Apify's paid plans get 10% to 30% off. Each run also has Apify's standard $0.00005 start charge.
+$2 per 1,000 profiles returned; missing accounts are free. Apify's paid plans get 10% to 30% off. Each run also has Apify's standard $0.00005 start charge.
 
 ## Limits
 
-- Public profile figures only, as TikTok shows them to logged-out visitors (rounded, e.g. 27.4M).
+- Exact counts (not rounded), read from the public profile page as a logged-out visitor.
 - Accounts that do not exist come back with a status and cost nothing.
 
 ## More tools
